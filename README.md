@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/softlogixtechnologies/nextjs-programmatic-seo-starter/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/softlogixtechnologies/nextjs-programmatic-seo-starter/actions/workflows/ci.yml/badge.svg"/></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg"/>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js_15+-000000?logo=nextdotjs&logoColor=white"/>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript_strict-3178C6?logo=typescript&logoColor=white"/>
@@ -85,6 +86,7 @@ Read [`docs/methodology.md`](docs/methodology.md) for how we plan, write and rol
 
 - `npm run audit` output above is from the sample data in this repo.
 - TypeScript strict mode passes on all source files.
+- Every push runs type check, content audit and `next build` in [GitHub Actions](.github/workflows/ci.yml).
 
 ## Need it built for you?
 
